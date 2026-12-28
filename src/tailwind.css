@@ -209,7 +209,7 @@
     background: linear-gradient(#041d38da, #031a33e8), url("assets/site/work-4-large.webp") center 60% / cover;
   }
   .process-photo {
-    @apply mx-auto aspect-[4/5] w-full max-w-[410px] border-2 border-sand object-cover;
+    @apply mx-auto aspect-[4/5] w-full max-w-[410px] object-cover;
   }
   .steps li { @apply relative border-b border-line py-6 pl-9 last:border-0; }
   .steps li::before {
