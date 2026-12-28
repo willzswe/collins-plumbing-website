@@ -1,454 +1,416 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GH">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Collins Plumbing Services - Fast, Affordable, Reliable Plumbing Services
-    </title>
-    <meta
-      name="description"
-      content="Professional plumbing services including leak repair, drain cleaning, pipe replacement, and emergency plumbing. Licensed, insured, and available 24/7."
-    />
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
-      rel="stylesheet"
-    />
-    <link rel="icon" href="assets/work-4.jpg" />
-    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Collins Plumbing Services | Plumbers in Kumasi, Ghana</title>
+    <meta name="description" content="Call Collins Plumbing Services in Old Tafo, Kumasi for leak repairs, drain cleaning, pipe installations, water heaters and 24/7 emergency plumbing. Get a free quote.">
+    <meta name="theme-color" content="#092849">
+    <link rel="icon" href="assets/site/drop.svg" type="image/svg+xml">
+    <link rel="preload" as="font" href="assets/fonts/dm-sans.woff2" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="assets/fonts/fraunces.woff2" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
   </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <nav class="container">
-        <div class="logo">
-          <i class="fas fa-wrench"></i>
-          CPS
+  <body class="bg-white font-sans text-body antialiased">
+    <a class="skip" href="#home">Skip to content</a>
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="absolute size-0 overflow-hidden">
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path d="M4 3h3q.8 0 1.2 1l1.4 4q.3.9-.5 1.6l-1.5 1.6a14 14 0 0 0 5.2 5.2l1.6-1.5q.7-.8 1.6-.5l4 1.4q1 .4 1 1.2v3c0 1.2-.8 1.9-2 1.9A18.5 18.5 0 0 1 2.1 5C2.1 3.8 2.8 3 4 3Z"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="whatsapp" viewBox="0 0 24 24">
+        <path d="M3.4 17.1a10 10 0 1 1 3.7 3.5L2 22Z"/>
+        <path stroke="none" fill="currentColor" d="M8.4 6.5h.7c.3 0 .5.1.6.5l1 2.3c.1.3.1.6-.1.8l-.8 1c-.2.2-.2.4 0 .7.9 1.5 2 2.4 3.6 3.1.3.1.5.1.7-.1l1.1-1.4c.2-.2.4-.2.7-.1l2.2 1.1c.3.1.5.3.5.5 0 .9-.3 1.7-.9 2.1-.9.7-2 .9-3.2.5-3.4-1-5.9-3.2-7.5-6.2-.9-1.8-.6-3.5.6-4.5.2-.2.5-.3.8-.3Z"/>
+      </symbol>
+    </svg>
+
+    <header id="header" class="sticky top-0 z-30 bg-white">
+      <div class="site-width flex h-full items-center justify-between gap-4">
+        <a href="#home" class="brand" aria-label="Collins Plumbing Services home">
+          <img src="assets/site/drop.svg" width="47" height="54" alt="">
+          <span>Collins<small>Plumbing Services</small></span>
+        </a>
+        <nav id="navigation" aria-label="Main menu">
+          <a href="#about">Who We Are</a>
+          <a href="#services">Our Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#whyus">Why Us?</a>
+          <a href="#contact">Contact Us</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="#contact" data-quote class="btn btn-dark header-quote" aria-haspopup="dialog">
+            Get Quote <svg class="icon -rotate-45" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <a class="whatsapp" href="https://wa.me/233200747372?text=Hi%20Collins%2C%20I%20found%20you%20through%20your%20website.%20What%20details%20or%20photos%20would%20help%20you%20give%20me%20a%20plumbing%20quote%3F" target="_blank" rel="noopener noreferrer" aria-label="Chat with Collins Plumbing Services on WhatsApp">
+            <svg class="icon size-[60%]" aria-hidden="true"><use href="#whatsapp"/></svg>
+          </a>
+          <button id="menu-toggle" class="grid size-11 place-items-center rounded-full bg-ink text-white lg:hidden" aria-label="Open menu" aria-controls="navigation" aria-expanded="false">
+            <svg class="icon size-6" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
         </div>
-        <ul class="nav-links">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#testimonials">Reviews</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="mobile-menu">
-          <i class="fas fa-bars"></i>
-        </div>
-      </nav>
+      </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-      <div class="container">
-        <div class="hero-content">
-          <h1>Collins Plumbing Services</h1>
-          <p class="tagline">Fast, Affordable, Reliable Plumbing Services</p>
-          <div class="cta-buttons">
-            <a href="tel:+233200747372" class="btn btn-primary">
-              <i class="fas fa-phone"></i>
-              Call Now
+    <main id="home">
+      <section class="hero relative isolate grid place-items-center overflow-hidden bg-ink px-5 text-center text-white" aria-labelledby="headline">
+        <img class="absolute inset-0 -z-20 size-full object-cover" src="assets/site/plumbing.webp" alt="" fetchpriority="high">
+        <div class="relative flex flex-col items-center">
+          <h1 id="headline" class="font-display font-semibold">Fast. Affordable. Reliable.</h1>
+          <p class="text-balance">Professional plumbing for homes and businesses in Kumasi,<br class="hidden md:block"> from everyday repairs to 24/7 emergency services.</p>
+          <a class="btn btn-sand" href="#contact" data-quote aria-haspopup="dialog">
+            Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <section id="about" class="section bg-mist">
+        <div class="inner-width grid items-center gap-10 md:grid-cols-2 md:gap-[8%]">
+          <div>
+            <h2 class="title">Who We Are</h2>
+            <div class="copy">
+              <p>Collins Plumbing Services is based in Old Tafo, Kumasi. Our plumbers bring over 28 years of experience to homes and businesses across the city.</p>
+              <p>Whether you’ve spotted a damp patch on the wall or need plumbing for a new building, we’ll explain the work, give you a clear price and test everything before we leave.</p>
+              <p>For burst pipes and other urgent repairs, you can call us any time, day or night.</p>
+            </div>
+            <a class="btn btn-sand mt-8" href="#contact" data-quote aria-haspopup="dialog">
+              Schedule a Consultation <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
             </a>
-            <a href="#contact" class="btn btn-secondary">
-              <i class="fas fa-clipboard-list"></i>
-              Get Free Quote
-            </a>
+          </div>
+          <div class="portrait relative">
+            <img class="size-full object-cover object-top" src="assets/site/plumber.webp" alt="Plumber in blue overalls holding a pipe wrench" width="960" height="1200">
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Services Section -->
-    <section id="services" class="services">
-      <div class="container">
-        <h2 class="section-title animate-on-scroll">Our Services</h2>
-        <div class="services-grid">
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-search"></i>
-            </div>
-            <h3>Leak Detection & Repair</h3>
-            <p>
-              Advanced leak detection technology to find and fix leaks quickly,
-              preventing water damage and saving you money.
-            </p>
-          </div>
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-shower"></i>
-            </div>
-            <h3>Drain Cleaning</h3>
-            <p>
-              Professional drain cleaning services to clear blockages and
-              restore proper water flow throughout your home.
-            </p>
-          </div>
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-tools"></i>
-            </div>
-            <h3>Pipe Replacement</h3>
-            <p>
-              Complete pipe replacement services using high-quality materials to
-              ensure long-lasting plumbing solutions.
-            </p>
-          </div>
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-fire"></i>
-            </div>
-            <h3>Water Heater Services</h3>
-            <p>
-              Installation, repair, and maintenance of water heaters to ensure
-              you always have hot water when you need it.
-            </p>
-          </div>
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-exclamation-triangle"></i>
-            </div>
-            <h3>Emergency Plumbing</h3>
-            <p>
-              24/7 emergency plumbing services for urgent repairs that can't
-              wait. We're here when you need us most.
-            </p>
-          </div>
-          <div class="service-card animate-on-scroll">
-            <div class="service-icon">
-              <i class="fas fa-wrench"></i>
-            </div>
-            <h3>General Repairs</h3>
-            <p>
-              Comprehensive plumbing repairs for faucets, toilets, fixtures, and
-              all your general plumbing needs.
-            </p>
+      <section id="services" class="section" aria-labelledby="services-title">
+        <div class="site-width text-center">
+          <h2 class="title" id="services-title">What We Do</h2>
+          <p class="intro">Explore our plumbing services and choose one to request a free quote.</p>
+          <div class="carousel relative text-left" role="region" aria-label="Plumbing services" aria-roledescription="carousel">
+            <ul id="service-list" class="service-list" tabindex="0" aria-label="All services">
+              <li class="service" id="service-1">
+                <div class="service-photo" style="--x:0%;--y:0%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>Leak Detection &amp; Repair</h3>
+                  <p class="mt-3 mb-5 grow">We trace hidden leaks in walls, floors and supply lines, then repair the damaged section to stop water loss.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for Leak Detection &amp; Repair">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li class="service" id="service-2">
+                <div class="service-photo" style="--x:50%;--y:0%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>Drain Cleaning</h3>
+                  <p class="mt-3 mb-5 grow">We clear blocked sinks, showers and drains, and check that water flows freely again.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for Drain Cleaning">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li class="service" id="service-3">
+                <div class="service-photo" style="--x:100%;--y:0%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>Pipe Replacement</h3>
+                  <p class="mt-3 mb-5 grow">We replace cracked or corroded pipes and install new water and waste lines for building projects.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for Pipe Replacement">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li class="service" id="service-4">
+                <div class="service-photo" style="--x:0%;--y:100%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>Water Heater Services</h3>
+                  <p class="mt-3 mb-5 grow">We install and service water heaters, diagnose heating faults and fix leaks around the unit.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for Water Heater Services">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li class="service" id="service-5">
+                <div class="service-photo" style="--x:50%;--y:100%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>Emergency Plumbing</h3>
+                  <p class="mt-3 mb-5 grow">We’re available 24/7 for burst pipes, sudden flooding and urgent repairs. Call us for immediate help.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for Emergency Plumbing">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+              <li class="service" id="service-6">
+                <div class="service-photo" style="--x:100%;--y:100%" aria-hidden="true"></div>
+                <div class="flex grow flex-col items-start p-6">
+                  <h3>General Repairs</h3>
+                  <p class="mt-3 mb-5 grow">We fix dripping taps, running toilets and broken fittings, and replace worn bathroom and kitchen fixtures.</p>
+                  <a class="text-link" href="#contact" data-quote aria-haspopup="dialog" aria-label="Request a quote for General Repairs">
+                    Request a Quote <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </li>
+            </ul>
+            <button class="round-control previous" aria-label="Previous service" aria-controls="service-list">
+              <svg class="icon rotate-180" aria-hidden="true"><use href="#chevron"/></svg>
+            </button>
+            <button class="round-control next" aria-label="Next service" aria-controls="service-list">
+              <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+            </button>
+            <div class="dots mt-6 flex justify-center" role="group" aria-label="Choose service slide"></div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-      <div class="container">
-        <div class="about-content">
-          <div class="about-text animate-on-scroll">
-            <h2 class="section-title" style="text-align: center">About CPS</h2>
-            <p>
-              With over 28 years of experience serving the community, Collins
-              Plumbing Services has built a reputation for excellence,
-              reliability, and outstanding customer service.
-            </p>
+      <section id="emergency" class="emergency px-5 py-16 text-center text-white md:py-20">
+        <h2 class="font-display text-4xl leading-tight font-semibold text-balance md:text-5xl">Need a plumber right now?</h2>
+        <p class="mx-auto mt-4 text-lg text-balance">Call our 24/7 emergency line for urgent repairs in Kumasi.</p>
+        <a class="btn btn-sand mt-8" href="tel:+233200747372"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg> 020 074 7372</a>
+      </section>
 
-            <p>
-              We understand that plumbing problems can be stressful and
-              disruptive to your daily life. That's why we focus on fast,
-              efficient solutions that get your plumbing back to working order
-              quickly. From routine maintenance to complex installations, we
-              have the expertise and tools to handle any plumbing challenge. We
-              stand behind our work with comprehensive warranties and are
-              available 24/7 for emergency services.
-            </p>
+      <section id="process" class="section bg-mist">
+        <div class="inner-width">
+          <div class="text-center">
+            <h2 class="title">Our Process</h2>
+            <p class="intro">What to expect when you book a plumber with us.</p>
           </div>
-          <div class="about-image animate-on-scroll">
-            <i class="fas fa-award"></i>
+          <div class="grid items-center gap-9 md:grid-cols-[2fr_3fr] md:gap-[7%]">
+            <img class="process-photo" src="assets/site/work-1.webp" srcset="assets/site/work-1-large.webp 2x" loading="lazy" width="512" height="512" alt="New drainage pipes installed alongside a block wall">
+            <ol class="steps">
+              <li>
+                <h3>1. Tell us what’s happening</h3>
+                <p>Call or send a message with your location, the problem and how soon you need help.</p>
+              </li>
+              <li>
+                <h3>2. Arrange a visit</h3>
+                <p>We agree on a time to inspect the plumbing and find the cause of the problem.</p>
+              </li>
+              <li>
+                <h3>3. Review the quote</h3>
+                <p>We explain your options and the cost of parts and labour before you decide to go ahead.</p>
+              </li>
+              <li>
+                <h3>4. Repair and test</h3>
+                <p>We complete the work, check for leaks and show you how everything works before we leave.</p>
+              </li>
+            </ol>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Why Choose Us Section -->
-    <section class="why-choose">
-      <div class="container">
-        <h2 class="section-title" style="color: white">Why Choose CPS?</h2>
-        <div class="features-grid">
-          <div class="feature-item animate-on-scroll">
-            <i class="fas fa-clock"></i>
-            <h3>24/7 Emergency Services</h3>
-            <p>
-              Available around the clock for urgent plumbing emergencies that
-              can't wait.
-            </p>
+      <section id="whyus" class="section">
+        <div class="inner-width grid items-start gap-12 lg:grid-cols-2 lg:gap-[7%]">
+          <div>
+            <h2 class="title">Why Choose Collins?</h2>
+            <div class="benefits">
+              <details name="benefits" open>
+                <summary>Local experience</summary>
+                <p>With more than 28 years of experience, our team handles everything from a faulty kitchen tap to pipework for a new commercial building.</p>
+              </details>
+              <details name="benefits">
+                <summary>Licensed and insured</summary>
+                <p>Our plumbers are licensed, bonded and insured. Ask us about the warranty that applies to your repair or installation.</p>
+              </details>
+              <details name="benefits">
+                <summary>Upfront pricing</summary>
+                <p>We explain what needs fixing and agree on a price with you before any work starts.</p>
+              </details>
+              <details name="benefits">
+                <summary>24/7 emergency response</summary>
+                <p>For urgent leaks and burst pipes, call <a href="tel:+233200747372" class="underline">020 074 7372</a> at any hour, including weekends.</p>
+              </details>
+            </div>
           </div>
-          <div class="feature-item animate-on-scroll">
-            <i class="fas fa-certificate"></i>
-            <h3>Licensed & Insured</h3>
-            <p>
-              Fully licensed, bonded, and insured for your peace of mind and
-              protection.
-            </p>
-          </div>
-          <div class="feature-item animate-on-scroll">
-            <i class="fas fa-dollar-sign"></i>
-            <h3>Transparent Pricing</h3>
-            <p>
-              Upfront, honest pricing with no hidden fees or surprise charges.
-            </p>
-          </div>
-          <div class="feature-item animate-on-scroll">
-            <i class="fas fa-shipping-fast"></i>
-            <h3>Quick Response Time</h3>
-            <p>
-              Fast response times to minimize inconvenience and prevent further
-              damage.
-            </p>
+          <div id="gallery">
+            <h2 class="title">Recent Work</h2>
+            <div class="gallery grid grid-cols-3 gap-2 sm:gap-3">
+              <a href="assets/site/work-1-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-1.webp" alt="Drain lines beside a new building" width="512" height="512" loading="lazy">
+              </a>
+              <a href="assets/site/work-2-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-2.webp" alt="Water storage tank and pump connection" width="512" height="512" loading="lazy">
+              </a>
+              <a href="assets/site/work-3-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-3.webp" alt="Concealed water pipes during construction" width="512" height="512" loading="lazy">
+              </a>
+              <a href="assets/site/work-4-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-4.webp" alt="Drain fittings beneath a double sink" width="512" height="512" loading="lazy">
+              </a>
+              <a href="assets/site/work-5-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-5.webp" alt="Outdoor vent pipe installation" width="512" height="512" loading="lazy">
+              </a>
+              <a href="assets/site/work-6-large.webp" aria-haspopup="dialog">
+                <img src="assets/site/work-6.webp" alt="Underground drainage junctions" width="512" height="512" loading="lazy">
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials">
-      <div class="container">
-        <h2 class="section-title animate-on-scroll">What Our Customers Say</h2>
-        <div class="testimonials-grid">
-          <div class="testimonial-card animate-on-scroll">
-            <div class="stars">★★★★★</div>
-            <p>
-              Collins Plumbing Services saved the day! They responded to our
-              emergency call within 30 minutes and had our burst pipe fixed in
-              no time. Professional, efficient, and reasonably priced. Highly
-              recommended!
-            </p>
-            <div class="testimonial-author">- Asabea Construction Consult</div>
+      <section id="testimonials" class="section bg-mist text-center" aria-labelledby="review-title">
+        <div class="inner-width">
+          <h2 class="title" id="review-title">What Our Customers Say</h2>
+          <div class="reviews mx-auto mt-9 max-w-3xl" aria-live="polite">
+            <figure>
+              <blockquote>“Collins Plumbing Services saved the day! They responded to our emergency call within 30 minutes and had our burst pipe fixed in no time. Professional, efficient, and reasonably priced. Highly recommended!”</blockquote>
+              <figcaption>Asabea Construction Consult</figcaption>
+            </figure>
+            <figure hidden>
+              <blockquote>“As a water utility, we know how much a reliable water supply depends on sound pipework. We recommend Collins Plumbing Services for their outstanding workmanship on pipe installations and repairs.”</blockquote>
+              <figcaption>Ghana Water Company</figcaption>
+            </figure>
+            <figure hidden>
+              <blockquote>“I've used Collins Plumbing Services for several plumbing issues over the years. They're always professional, punctual, and their work is top-notch. Fair pricing and excellent customer service every time.”</blockquote>
+              <figcaption>St. Jane Company</figcaption>
+            </figure>
           </div>
-          <div class="testimonial-card animate-on-scroll">
-            <div class="stars">★★★★★</div>
-            <p>
-              Outstanding service from start to finish. They installed our new
-              water heater quickly and explained everything clearly. The
-              technician was courteous and cleaned up after the job. Will
-              definitely use them again.
-            </p>
-            <div class="testimonial-author">- Ghana Water Company</div>
-          </div>
-          <div class="testimonial-card animate-on-scroll">
-            <div class="stars">★★★★★</div>
-            <p>
-              I've used Collins Plumbing Services for several plumbing issues
-              over the years. They're always professional, punctual, and their
-              work is top-notch. Fair pricing and excellent customer service
-              every time.
-            </p>
-            <div class="testimonial-author">- St. Jane Company</div>
+          <div class="mt-7 flex items-center justify-center gap-5">
+            <button class="round-control previous" aria-label="Previous review"><svg class="icon rotate-180" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="review-position text-sm font-semibold text-ink tabular-nums">1 / 3</span>
+            <button class="round-control next" aria-label="Next review"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Gallery Section -->
-    <section class="gallery">
-      <div class="container">
-        <h2 class="section-title animate-on-scroll">Recent Work</h2>
-        <div class="gallery-grid">
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-1.png" alt="" />
+      <section id="contact" class="section">
+        <div class="inner-width grid items-start gap-12 md:grid-cols-[4fr_6fr] md:gap-[6%]">
+          <div class="min-w-0">
+            <h2 class="title">Contact Us</h2>
+            <p class="mb-8 text-lg">Need a quote or help with a repair? Speak to our team in Old Tafo.</p>
+            <address class="space-y-6 not-italic">
+              <div class="contact-row">
+                <svg class="icon" aria-hidden="true"><use href="#phone"/></svg>
+                <div><a href="tel:+233200747372">020 074 7372</a><br><a href="tel:+233547040016">054 704 0016</a></div>
+              </div>
+              <div class="contact-row">
+                <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>
+                <a class="wrap-anywhere" href="mailto:collinsplumbingsev@gmail.com">collinsplumbingsev@gmail.com</a>
+              </div>
+              <div class="contact-row">
+                <svg class="icon" aria-hidden="true"><use href="#pin"/></svg>
+                <div>P.O. Box 3789<br>Old Tafo, Kumasi, Ghana<br>
+                  <a class="text-link mt-1" href="https://www.google.com/maps/search/?api=1&amp;query=6.74282,-1.61638" target="_blank" rel="noopener noreferrer">
+                    Open in Google Maps <svg class="icon -rotate-45" aria-hidden="true"><use href="#arrow"/></svg>
+                  </a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <svg class="icon" aria-hidden="true"><use href="#clock"/></svg>
+                <div>Mon–Fri &nbsp; 8 am – 6 pm<br>Sat–Sun &nbsp; 12 am – 4 pm<br><strong class="font-semibold">24/7 emergency service</strong></div>
+              </div>
+            </address>
           </div>
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-2.jpg" alt="" />
-          </div>
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-3.png" alt="" />
-          </div>
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-4.jpg" alt="" />
-          </div>
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-5.jpeg" alt="" />
-          </div>
-          <div class="gallery-item animate-on-scroll">
-            <img src="/assets/work-6.jpg" alt="" />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-      <div class="container">
-        <h2 class="section-title animate-on-scroll">Get In Touch</h2>
-        <div class="contact-content">
-          <div class="contact-info animate-on-scroll">
-            <h3>Contact Information</h3>
-            <div class="contact-item">
-              <i class="fas fa-phone"></i>
-              <div>
-                <strong>Phone:</strong><br />
-                <a href="tel:+233200747372"> 0200747372</a> /
-                <a href="tel:+233547040016"> 0547040016</a>
+          <div class="bg-mist p-6 sm:p-9">
+            <h3 class="mb-6 text-2xl font-semibold text-ink">Request a Callback</h3>
+            <form id="contact-form" class="enquiry" method="dialog">
+              <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
+                <label>Full name
+                  <input name="name" type="text" autocomplete="name" required maxlength="80" placeholder="Your name">
+                </label>
+                <label>Phone number
+                  <input name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="Your phone number">
+                </label>
               </div>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-envelope"></i>
-              <div>
-                <strong>Email:</strong><br />
-                <a href="mailto:collinsplumbingsev@gmail.com"
-                  >collinsplumbingsev@gmail.com</a
-                >
+              <div class="grid gap-4 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
+                <label>Area or town <span>(optional)</span>
+                  <input name="area" type="text" placeholder="e.g. Old Tafo" maxlength="80">
+                </label>
+                <label>Email <span>(optional)</span>
+                  <input name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120">
+                </label>
               </div>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <div>
-                <strong>Address:</strong><br />
-                P.O.BOX 3789<br />
-                Old Tafo - Kumasi
-              </div>
-            </div>
-            <div class="contact-item">
-              <i class="fas fa-clock"></i>
-              <div>
-                <strong>Hours:</strong><br />
-                24/7 Emergency Service<br />
-                Mon-Fri: 8AM-6PM<br />
-                Sat-Sun: 12AM-4PM
-              </div>
-            </div>
-          </div>
-          <div class="contact-form animate-on-scroll">
-            <h3>Request a Callback</h3>
-            <form id="contactForm">
-              <div class="form-group">
-                <label for="name">Name *</label>
-                <input type="text" id="name" name="name" required />
-              </div>
-              <div class="form-group">
-                <label for="phone">Phone *</label>
-                <input type="tel" id="phone" name="phone" required />
-              </div>
-              <div class="form-group">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" />
-              </div>
-              <div class="form-group">
-                <label for="message">Message *</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="4"
-                  placeholder="Describe your plumbing issue..."
-                  required
-                ></textarea>
-              </div>
-              <button
-                type="submit"
-                class="btn btn-primary"
-                style="width: 100%; display: flex; justify-content: center"
-              >
-                <i class="fas fa-paper-plane"></i>
-                Send Message
+              <label>Service
+                <select name="service">
+                  <option value="">General enquiry</option>
+                  <option>Leak Detection &amp; Repair</option>
+                  <option>Drain Cleaning</option>
+                  <option>Pipe Replacement</option>
+                  <option>Water Heater Services</option>
+                  <option>Emergency Plumbing</option>
+                  <option>General Repairs</option>
+                </select>
+              </label>
+              <label>What do you need help with?
+                <textarea name="message" required rows="3" maxlength="650" placeholder="Describe the job and when you’d like a plumber to visit."></textarea>
+              </label>
+              <details class="message-preview">
+                <summary>Preview WhatsApp message</summary>
+                <p></p>
+              </details>
+              <button type="submit" class="btn btn-dark w-full">
+                <svg class="icon" aria-hidden="true"><use href="#whatsapp"/></svg> Continue to WhatsApp
               </button>
+              <p class="text-center text-sm">Review and send in WhatsApp or <button type="submit" value="email" class="font-semibold text-ink underline underline-offset-2">use email instead</button>.</p>
             </form>
           </div>
         </div>
+        <details id="map" class="inner-width mt-10 border-y border-line">
+          <summary class="flex cursor-pointer items-center justify-between py-4 font-semibold text-ink">
+            Map of Old Tafo, Kumasi <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
+          </summary>
+          <iframe title="Google map of Old Tafo, Kumasi" class="mb-4 h-72 w-full" loading="lazy" allowfullscreen
+            data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126847.014!2d-1.61638!3d6.74282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNDQnMzQuNCJOIDHCsDM2JzU5LjAiVw!5e0!3m2!1sen!2sgh!4v1620000000000!5m2!1sen!2sgh"></iframe>
+        </details>
+      </section>
+    </main>
 
-        <!-- Google Maps Embed -->
-        <div class="map-container animate-on-scroll">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126847.014!2d-1.61638!3d6.74282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNDQnMzQuNCJOIDHCsDM2JzU5LjAiVw!5e0!3m2!1sen!2sgh!4v1620000000000!5m2!1sen!2sgh"
-            width="100%"
-            height="100%"
-            style="border: 0"
-            allowfullscreen=""
-            loading="lazy"
-          >
-          </iframe>
+    <footer class="bg-ink text-white/80">
+      <div class="site-width grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_.8fr_1.2fr] lg:py-20">
+        <div>
+          <a href="#home" class="brand" aria-label="Collins Plumbing Services home">
+            <img src="assets/site/drop.svg" width="47" height="54" alt="" loading="lazy">
+            <span>Collins<small>Plumbing Services</small></span>
+          </a>
+          <p class="mt-5 max-w-64">Plumbing repairs, installations and emergency callouts across Kumasi.</p>
+        </div>
+        <div>
+          <h3>Our Services</h3>
+          <a href="#contact" data-quote aria-haspopup="dialog">Leak Detection &amp; Repair</a>
+          <a href="#contact" data-quote aria-haspopup="dialog">Drain Cleaning</a>
+          <a href="#contact" data-quote aria-haspopup="dialog">Pipe Replacement</a>
+          <a href="#contact" data-quote aria-haspopup="dialog">Water Heater Services</a>
+          <a href="#contact" data-quote aria-haspopup="dialog">Emergency Plumbing</a>
+          <a href="#contact" data-quote aria-haspopup="dialog">General Repairs</a>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="#about">Who We Are</a>
+          <a href="#services">Our Services</a>
+          <a href="#process">Our Process</a>
+          <a href="#whyus">Why Us?</a>
+          <a href="#gallery">Recent Work</a>
+          <a href="#testimonials">Customer Reviews</a>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <a href="tel:+233200747372">020 074 7372</a>
+          <a href="tel:+233547040016">054 704 0016</a>
+          <a class="wrap-anywhere" href="mailto:collinsplumbingsev@gmail.com">collinsplumbingsev@gmail.com</a>
+          <p class="mt-4">P.O. Box 3789<br>Old Tafo, Kumasi, Ghana</p>
         </div>
       </div>
-    </section>
-
-    <!-- Footer CTA Section -->
-    <section class="footer-cta">
-      <div class="container">
-        <h2>Ready to Fix Your Plumbing Issues?</h2>
-        <p style="font-size: 1rem; margin-top: -1rem; margin-bottom: 2rem">
-          Don't let plumbing problems disrupt your day. Contact us now for fast,
-          professional service!
-        </p>
-        <a
-          href="tel:+233200747372"
-          class="btn btn-secondary"
-          style="background: white; color: #ff6b35; border: none"
-        >
-          <i class="fas fa-phone"></i>
-          Call 0200747372
-        </a>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-section">
-            <h3>Collins Plumbing Services</h3>
-            <p>
-              Your trusted local plumbing experts, providing reliable service
-              with a commitment to excellence since 2008.
-            </p>
-            <div style="margin-top: 1rem">
-              <i
-                class="fab fa-facebook"
-                style="font-size: 1.5rem; margin-right: 1rem; color: #2196f3"
-              ></i>
-              <i
-                class="fab fa-twitter"
-                style="font-size: 1.5rem; margin-right: 1rem; color: #2196f3"
-              ></i>
-              <i
-                class="fab fa-instagram"
-                style="font-size: 1.5rem; margin-right: 1rem; color: #2196f3"
-              ></i>
-              <i
-                class="fab fa-linkedin"
-                style="font-size: 1.5rem; color: #2196f3"
-              ></i>
-            </div>
-          </div>
-          <div class="footer-section">
-            <h3>Quick Links</h3>
-            <a href="#services">Our Services</a>
-            <a href="#about">About Us</a>
-            <a href="#testimonials">Customer Reviews</a>
-            <a href="#contact">Contact Us</a>
-            <a href="#emergency">Emergency Services</a>
-          </div>
-          <div class="footer-section">
-            <h3>Services</h3>
-            <a href="#">Leak Detection</a>
-            <a href="#">Drain Cleaning</a>
-            <a href="#">Pipe Replacement</a>
-            <a href="#">Water Heater Repair</a>
-            <a href="#">Emergency Plumbing</a>
-          </div>
-          <div class="footer-section">
-            <h3>Contact Info</h3>
-            <p><i class="fas fa-phone"></i> +233200747372</p>
-            <p><i class="fas fa-envelope"></i> collinsplumbingsev@gmail.com</p>
-            <p>
-              <i class="fas fa-map-marker-alt"></i> P.O.BOX 3789<br />Old Tafo -
-              Kumasi
-            </p>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p>
-            &copy; 2025 Collins plumbing Services. All rights reserved. |
-            <a href="#" style="color: #ccc">Privacy Policy</a> |
-            <a href="#" style="color: #ccc">Terms of Service</a>
-          </p>
-        </div>
+      <div class="border-t border-white/15 px-6 py-6 text-center text-sm">
+        © <span id="year">2026</span> Collins Plumbing Services. All rights reserved.
       </div>
     </footer>
 
-    <!-- WhatsApp Button -->
-    <a
-      href="https://wa.me/+233200747372"
-      class="whatsapp-btn"
-      target="_blank"
-      title="Chat on WhatsApp"
-    >
-      <i class="fab fa-whatsapp"></i>
-    </a>
+    <dialog id="quote" aria-labelledby="quote-title" class="bg-white px-6 sm:px-9">
+      <div class="quote-heading">
+        <button class="dismiss" aria-label="Close quote form" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+        <h2 id="quote-title" class="pr-8 text-2xl font-bold tracking-tight text-ink">Request a Free Quote</h2>
+      </div>
+      <p class="mb-6 text-[15px]">Tell us what you need. For emergencies, call <a class="whitespace-nowrap font-semibold underline" href="tel:+233200747372">020 074 7372</a>.</p>
+    </dialog>
+    <dialog id="lightbox" aria-label="Recent work photo viewer" class="bg-transparent text-white">
+      <button class="dismiss" aria-label="Close photo" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      <img class="mx-auto aspect-square max-h-[68dvh] w-full object-contain" alt="">
+      <div class="mt-4 flex items-center justify-center gap-4">
+        <button class="round-control previous" aria-label="Previous photo"><svg class="icon rotate-180" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <p class="grow text-center text-sm sm:text-base" aria-live="polite"></p>
+        <button class="round-control next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+      </div>
+    </dialog>
   </body>
 </html>

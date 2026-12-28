@@ -1,0 +1,22 @@
+{
+  "name": "collins-plumbing-website",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "css": "tailwindcss -i ./src/tailwind.css -o ./style.css --minify",
+    "dev": "npm run css && concurrently -k \"npm run css -- --watch=always\" \"vite --host 127.0.0.1\"",
+    "build": "npm run css && node scripts/build.mjs",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource-variable/fraunces": "^6.0.2",
+    "@tailwindcss/cli": "^4.3.5",
+    "concurrently": "^9.2.5",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^7.3.8"
+  }
+}
