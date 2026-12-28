@@ -28,7 +28,7 @@ The six gallery photos use 512px WebP thumbnails and 1254px WebP images in the v
 
 ## Enquiries
 
-The quote dialog and callback form prepare a message for WhatsApp at +233 20 074 7372 or an email draft to collinsplumbingsev@gmail.com. Visitors complete the send step in their chosen app. The site has no submission database or mail server. Opening a WhatsApp link sends the draft text to WhatsApp to populate the message. The embedded Google map loads when its section opens.
+The quote dialog and callback form prepare a message for WhatsApp at +233 20 074 7372 or an email draft to collinsplumbingsev@gmail.com. Visitors complete the send step in their chosen app. The site has no submission database or mail server. Opening a WhatsApp link sends the draft text to WhatsApp to populate the message. The map is always expanded and loads as visitors approach the contact section. Keep the coordinates in the map and the address link in sync.
 
 The preview shows the same draft that opens in WhatsApp. Each service has its own prompt, quote request and callback wording under `jobs` in `script.js`. The optional area and email appear only when filled in. The standalone WhatsApp link uses a separate greeting without any form details.
 

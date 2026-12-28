@@ -239,8 +239,6 @@
   .contact-row { @apply flex items-start gap-4 text-[17px]; }
   .contact-row > .icon { @apply mt-1 size-[21px] text-ocean; }
   .contact-row a:hover { @apply underline; }
-  #map .icon { rotate: 90deg; }
-  #map[open] .icon { rotate: -90deg; }
   .enquiry { @apply grid gap-4; }
   .enquiry label { @apply block text-sm font-semibold text-ink; }
   .enquiry label span { @apply font-normal text-body; }

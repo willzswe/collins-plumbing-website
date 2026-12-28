@@ -275,9 +275,4 @@ for (const form of [contactForm, quoteForm]) {
   })
 }
 
-const map = document.querySelector('#map')
-map.addEventListener('toggle', () => {
-  const frame = map.querySelector('iframe')
-  if (map.open && !frame.hasAttribute('src')) frame.src = frame.dataset.src
-})
 document.querySelector('#year').textContent = new Date().getFullYear()
